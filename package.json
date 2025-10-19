@@ -1,0 +1,17 @@
+{
+    "name": "mew-browser",
+    "private": true,
+    "scripts": {
+      "build": "nuxt build",
+      "dev": "nuxt dev",
+      "generate": "nuxt generate",
+      "preview": "nuxt preview"
+    },
+    "devDependencies": {
+      "nuxt": "^3.0.0",
+      "axios": "^1.0.0"
+    },
+    "dependencies": {
+      "vue": "^3.0.0"
+    }
+  }
